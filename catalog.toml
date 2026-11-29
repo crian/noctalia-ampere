@@ -1,7 +1,7 @@
 [[plugin]]
 id = "crian/ampere"
 name = "Ampere"
-version = "1.0.0"
+version = "1.0.1"
 author = "crian"
 license = "GPL-2.0-or-later"
 icon = "battery"
